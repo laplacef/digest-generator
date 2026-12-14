@@ -47,7 +47,7 @@ dependencies = [
     "feedparser>=6.0.12",
     "gliclass>=0.1.21,<0.2",
     "httpx>=0.29.0",
-    "huggingface-hub>=2.5.0",
+    "huggingface-hub>=2.6.0",
     "loguru>=0.8.0",
     "markdown-it-py>=4.3.0",
     "ollama>=0.6.5",
@@ -55,7 +55,7 @@ dependencies = [
     "pydantic-settings>=2.16.4",
     "pyyaml>=6.0.4",
     "torch>=2.10.0",
-    "transformers>=5.24.1",
+    "transformers>=5.26.0",
     "typer>=0.29.3",
 ]
 
@@ -72,7 +72,7 @@ digest-generator = "digest_generator.cli:app"
 [project.optional-dependencies]
 dev = [
     "pre-commit>=4.0.1",
-    "ruff>=0.17.6",
+    "ruff>=0.17.7",
     "mypy>=1.14.1",
     "bandit[toml]>=1.9.4",
     "pytest>=9.0.3",
